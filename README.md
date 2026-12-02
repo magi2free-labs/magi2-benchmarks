@@ -38,22 +38,23 @@ Independent, reproducible engineering data for **MAGI-2** video generation — c
 
 ---
 
-## 2. Same-Frame Benchmark: MAGI-2 480B vs. Google Veo 3.1
+## 2. Same-Frame Benchmark: MAGI-2 480B vs. Google Veo 3.1 vs. MiniMax H3
 
-Six identical 1080p start frames (SHA-256 locked, tested Nov 30, 2026), unedited single-pass renders. Interactive side-by-side synced player with clickable timestamp chips is live at [Magi 2 vs Veo 3.1 Live Test](https://magi2free.com/magi-2-vs-veo).
+Six identical 1080p start frames (SHA-256 locked, tested Nov 30 – Dec 2, 2026), unedited single-pass renders across **3 models** (18 clips total). Interactive 3-column synced player with clickable timestamp chips is live at [Magi 2 vs Veo 3.1 & MiniMax H3 Live Test](https://magi2free.com/magi-2-vs-veo).
 
-| Case | Start Frame SHA-256 | What We Tested | MAGI-2 480B (10s 1080p 25fps) | Google Veo 3.1 (7.85s 1080p 24fps) | Winner |
-| :--- | :---: | :--- | :--- | :--- | :---: |
-| **T1 Dialogue** | `4d2c4b94` | Lip-sync + requested Shot 2 + "no music" | Clean lip-sync + Shot 2 cut (`6.12s`), **but** unrequested `1.28s` jump-cut & piano tail | Clean speech & pure room tone, single 8s take | **MAGI-2\*** |
-| **T2 Perfume** | `00690716` | Unscrew cap, pour liquid, rotate, Foley only | Unscrewed cap cleanly, then poured from empty cap + Shot 2 piano | Poured through closed cap & spawned double cap | **Both fail** |
-| **T3 40° Arc** | `fe9b4c01` | Start+End frames, 40° orbit, 0 cuts | Smooth 3D parallax, `0` cuts, `27.0 dB` End-frame PSNR | Right wall folds like cardboard at `2.2s`, invents barista at `3.0s` (`19.8 dB`) | **MAGI-2** |
-| **T4 Water** | `2e123ce5` | Water on linen, typing, `"CLOSING"` text | `"CLOSING"` 7/7, **but** glue-like water puddle on dry linen, extra monitor, `-8.2 LUFS` lo-fi beat | Real capillary water soak into linen, clean monitor, pure Foley | **Veo 3.1** |
-| **T5 2D Anime** | `5dd1723a` | Cel-shaded Tokyo rooftop sword draw + cut | Extra `2.48s` hilt cut, city drifts to feudal clay roofs at `5.0s`, `-12.2 LUFS` score | Holds neon Tokyo skyline, minor double hilt, skips requested cut | **Veo 3.1** |
-| **T6 3D Robot** | `6a7ae508` | 3D brass robot + watch + requested Shot 2 | Solid brass textures + clean `5.04s` Shot 2 cut (mastered hot `+1.5 dBFS`) | Adds cartoon mouth, never cuts to Shot 2 | **MAGI-2** |
+| Case | Start Frame SHA-256 | MAGI-2 480B (10s 1080p 25fps) | Google Veo 3.1 (7.85s 1080p 24fps) | MiniMax H3 Local int8 (10.12s 768p 24fps) |
+| :--- | :---: | :--- | :--- | :--- |
+| **T1 Dialogue** | `4d2c4b94` | Clean lip-sync + Shot 2 (`6.12s`), **but** extra `1.28s` jump-cut & piano tail | Clean speech & pure room tone, single 8s take (0 cuts) | Clean `4.08s` Shot 2 cut (0 jump-cut), 0 music, darker 32 kHz voice |
+| **T2 Perfume** | `00690716` | Unscrews cap, pours from empty cap + Shot 2 piano | Pours through closed cap & double cap; pure Foley | Pours from empty cap, drops Shot 2 (0 cuts), full orchestral score |
+| **T3 40° Arc** | `fe9b4c01` | Smooth 3D parallax, `0` cuts, **`27.0 dB`** end match | Right wall folds at `2.2s`, invents barista (`19.8 dB`) | Smooth 0-cut 3D arc (lowest jitter), slight end offset (`20.9 dB`) |
+| **T4 Water** | `2e123ce5` | `"CLOSING"` 7/7, **but** glue-like water on dry linen, extra monitor, `-8.2 LUFS` beat | Real capillary water soak, clean monitor, pure Foley | Glossy puddle → partial soak, clean `"CLOSING"` & hands; guitar fades at `7.5s` |
+| **T5 2D Anime** | `5dd1723a` | Extra `2.48s` hilt cut, drifts to feudal clay roofs at `5.0s`, `-12.2 LUFS` score | Holds neon Tokyo skyline, minor double hilt, skips cut | Holds neon Tokyo & single hilt, `7.04s` cut, **but** taiko/brass battle drums (`-10.8 LUFS`) + blur dive end |
+| **T6 3D Robot** | `6a7ae508` | Solid brass + clean `5.04s` Shot 2 tracking cut, 0 music (mastered hot `+1.5 dBFS`) | Adds cartoon mouth, skips Shot 2; clean audio | Clean brass, `"Whoa, it still ticks!"` 4/4, 0 music, tighter `4.17s` Shot 2 close-up |
 
 ### Honest Takeaways
-- **Where MAGI-2 480B wins**: 4–30s single-pass multi-shot scenes, Start+End 3D camera arcs (`0` cuts when anchored), 3D/CGI look, and up to 20 multimodal references (`10` images, `5` videos, `5` audio).
-- **Where Veo 3.1 wins**: Strict `"no music"` Foley obedience (`6/6` tests vs. MAGI-2 violating `"no music"` on `3/4` prompts), realistic liquid-on-fabric physics, 2D anime location lock, and up to 4K API output.
+- **Where MAGI-2 480B wins**: 4–30s single-pass multi-shot scenes, Start+End 3D camera arcs (`0` cuts, `27.0 dB` end lock), 3D/CGI look, and up to 20 multimodal references (`10` images, `5` videos, `5` audio).
+- **Where Veo 3.1 wins**: Strict `"no music"` Foley obedience (**4/4 explicit tests** vs. MiniMax H3 **2/4** vs. MAGI-2 **1/4**), realistic liquid-on-fabric physics, 2D anime location lock, and up to 4K API output.
+- **Where local MiniMax H3 int8 lands**: Runs on the same 96GB Blackwell in `9.41–11.12 min` (`~27.5 s/step`, 62.32 GiB weights vs. MAGI-2 NVFP4's `33.3 min` 1080p Refiner) with clean multi-shot cuts on T1/T3/T5/T6, at lower 768p resolution and narrower 32 kHz audio.
 - **Prompting mitigations**: Explicit closing audio lock lines and Start-Frame framing alignment rules are documented in the [Magi 2 Prompt Guide](https://magi2free.com/prompt-guide).
 
 ---
