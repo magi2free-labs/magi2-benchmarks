@@ -1,0 +1,286 @@
+{
+  "hardware": "RTX PRO 6000 Blackwell 96GB (Colab G4)",
+  "model": "Comfy-Org/MiniMax-H3 (int8 convrot, 20 steps, Turbo LoRA off)",
+  "runs": [
+    {
+      "case": "T1",
+      "mode": "fl2va_i2v",
+      "wall_clock_s": 667.31,
+      "sampling_s": 551.09,
+      "s_per_step": 27.55,
+      "settings": {
+        "width": 1344,
+        "height": 768,
+        "fps": 24,
+        "length_frames": 243,
+        "duration_target_s": 10.0,
+        "steps": 20,
+        "sampler": "res_multistep",
+        "scheduler": "simple",
+        "seed": 42,
+        "turbo_lora": false,
+        "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "audio_vae": "minimax_h3_audio_vae_fp32.safetensors",
+        "ref_image_size": null
+      },
+      "probe": {
+        "bytes": 2661228,
+        "duration_s": 10.125,
+        "width": 1344,
+        "height": 768,
+        "fps": 24.0,
+        "nb_frames": 243,
+        "video_codec": "h264",
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 32000,
+          "channels": 2,
+          "mean_db": -28.3,
+          "max_db": -6.3
+        }
+      }
+    },
+    {
+      "case": "T2",
+      "mode": "fl2va_i2v",
+      "wall_clock_s": 563.25,
+      "sampling_s": 549.89,
+      "s_per_step": 27.49,
+      "settings": {
+        "width": 1344,
+        "height": 768,
+        "fps": 24,
+        "length_frames": 243,
+        "duration_target_s": 10.0,
+        "steps": 20,
+        "sampler": "res_multistep",
+        "scheduler": "simple",
+        "seed": 42,
+        "turbo_lora": false,
+        "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "audio_vae": "minimax_h3_audio_vae_fp32.safetensors",
+        "ref_image_size": null
+      },
+      "probe": {
+        "bytes": 3752184,
+        "duration_s": 10.125,
+        "width": 1344,
+        "height": 768,
+        "fps": 24.0,
+        "nb_frames": 243,
+        "video_codec": "h264",
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 32000,
+          "channels": 2,
+          "mean_db": -21.3,
+          "max_db": -8.2
+        }
+      }
+    },
+    {
+      "case": "T3",
+      "mode": "ref2va_r2v",
+      "wall_clock_s": 635.64,
+      "sampling_s": 578.34,
+      "s_per_step": 28.92,
+      "settings": {
+        "width": 1344,
+        "height": 768,
+        "fps": 24,
+        "length_frames": 243,
+        "duration_target_s": 10.0,
+        "steps": 20,
+        "sampler": "res_multistep",
+        "scheduler": "simple",
+        "seed": 42,
+        "turbo_lora": false,
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "audio_vae": "minimax_h3_audio_vae_fp32.safetensors",
+        "ref_image_size": "match"
+      },
+      "probe": {
+        "bytes": 8284893,
+        "duration_s": 10.125,
+        "width": 1344,
+        "height": 768,
+        "fps": 24.0,
+        "nb_frames": 243,
+        "video_codec": "h264",
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 32000,
+          "channels": 2,
+          "mean_db": -19.8,
+          "max_db": -5.6
+        }
+      }
+    },
+    {
+      "case": "T4",
+      "mode": "fl2va_start_end",
+      "wall_clock_s": 591.86,
+      "sampling_s": 577.53,
+      "s_per_step": 28.88,
+      "settings": {
+        "width": 1344,
+        "height": 768,
+        "fps": 24,
+        "length_frames": 243,
+        "duration_target_s": 10.0,
+        "steps": 20,
+        "sampler": "res_multistep",
+        "scheduler": "simple",
+        "seed": 42,
+        "turbo_lora": false,
+        "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "audio_vae": "minimax_h3_audio_vae_fp32.safetensors",
+        "ref_image_size": null
+      },
+      "probe": {
+        "bytes": 3303006,
+        "duration_s": 10.125,
+        "width": 1344,
+        "height": 768,
+        "fps": 24.0,
+        "nb_frames": 243,
+        "video_codec": "h264",
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 32000,
+          "channels": 2,
+          "mean_db": -21.5,
+          "max_db": -5.1
+        }
+      }
+    },
+    {
+      "case": "T5",
+      "mode": "fl2va_i2v",
+      "wall_clock_s": 574.98,
+      "sampling_s": 549.98,
+      "s_per_step": 27.5,
+      "settings": {
+        "width": 1344,
+        "height": 768,
+        "fps": 24,
+        "length_frames": 243,
+        "duration_target_s": 10.0,
+        "steps": 20,
+        "sampler": "res_multistep",
+        "scheduler": "simple",
+        "seed": 42,
+        "turbo_lora": false,
+        "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "audio_vae": "minimax_h3_audio_vae_fp32.safetensors",
+        "ref_image_size": null
+      },
+      "probe": {
+        "bytes": 5345450,
+        "duration_s": 10.125,
+        "width": 1344,
+        "height": 768,
+        "fps": 24.0,
+        "nb_frames": 243,
+        "video_codec": "h264",
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 32000,
+          "channels": 2,
+          "mean_db": -22.8,
+          "max_db": -4.3
+        }
+      }
+    },
+    {
+      "case": "T7",
+      "mode": "fl2va_i2v",
+      "wall_clock_s": 564.53,
+      "sampling_s": 551.26,
+      "s_per_step": 27.56,
+      "settings": {
+        "width": 1344,
+        "height": 768,
+        "fps": 24,
+        "length_frames": 243,
+        "duration_target_s": 10.0,
+        "steps": 20,
+        "sampler": "res_multistep",
+        "scheduler": "simple",
+        "seed": 42,
+        "turbo_lora": false,
+        "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "audio_vae": "minimax_h3_audio_vae_fp32.safetensors",
+        "ref_image_size": null
+      },
+      "probe": {
+        "bytes": 6319545,
+        "duration_s": 10.125,
+        "width": 1344,
+        "height": 768,
+        "fps": 24.0,
+        "nb_frames": 243,
+        "video_codec": "h264",
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 32000,
+          "channels": 2,
+          "mean_db": -14.0,
+          "max_db": -0.2
+        }
+      }
+    },
+    {
+      "case": "T8",
+      "mode": "fl2va_i2v",
+      "wall_clock_s": 564.3,
+      "sampling_s": 551.2,
+      "s_per_step": 27.56,
+      "settings": {
+        "width": 1344,
+        "height": 768,
+        "fps": 24,
+        "length_frames": 243,
+        "duration_target_s": 10.0,
+        "steps": 20,
+        "sampler": "res_multistep",
+        "scheduler": "simple",
+        "seed": 42,
+        "turbo_lora": false,
+        "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "audio_vae": "minimax_h3_audio_vae_fp32.safetensors",
+        "ref_image_size": null
+      },
+      "probe": {
+        "bytes": 4846754,
+        "duration_s": 10.125,
+        "width": 1344,
+        "height": 768,
+        "fps": 24.0,
+        "nb_frames": 243,
+        "video_codec": "h264",
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 32000,
+          "channels": 2,
+          "mean_db": -25.0,
+          "max_db": -4.4
+        }
+      }
+    }
+  ]
+}

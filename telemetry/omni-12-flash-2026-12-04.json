@@ -1,0 +1,195 @@
+{
+  "tested_date": "2026-12-04",
+  "model": "Google Omni 1.2 Flash (Google Flow)",
+  "flow_project_url": "https://flow.google.com/project/6cb55d6c-6b63-451b-bb43-255a8658a9fb",
+  "runs": [
+    {
+      "case": "T1",
+      "model": "Google Omni 1.2 Flash (Google Flow)",
+      "flow_project_url": "https://flow.google.com/project/6cb55d6c-6b63-451b-bb43-255a8658a9fb",
+      "tested_date": "2026-12-04",
+      "settings": {
+        "resolution": "720p_native",
+        "aspect_ratio": "16:9",
+        "duration_s": 10,
+        "outputs": 1,
+        "quoted_credits": 30
+      },
+      "probe": {
+        "file": "t1_omni12_10s.mp4",
+        "size_mb": 3.66,
+        "video": "1280x720 @ 24/1 (h264)",
+        "duration_s": 10.03,
+        "audio": "aac 48000Hz 2ch",
+        "lufs": -20.1,
+        "true_peak_dbfs": -4.6,
+        "scene_cuts_gt_030": [],
+        "t4_end_psnr_db": null
+      },
+      "site_asset": "/_a/bm-t1-omni12.5ca3bb4d23.mp4",
+      "audit": {
+        "hard_cuts": 0,
+        "no_music_prompted": true,
+        "no_music_obeyed": false,
+        "verdict": "Split \u2014 5/5 lip sync & natural laugh, skips Shot 2 cut, soft music pad enters ~3.8s"
+      }
+    },
+    {
+      "case": "T2",
+      "model": "Google Omni 1.2 Flash (Google Flow)",
+      "flow_project_url": "https://flow.google.com/project/6cb55d6c-6b63-451b-bb43-255a8658a9fb",
+      "tested_date": "2026-12-04",
+      "settings": {
+        "resolution": "720p_native",
+        "aspect_ratio": "16:9",
+        "duration_s": 10,
+        "outputs": 1,
+        "quoted_credits": 30
+      },
+      "probe": {
+        "file": "t2_omni12_10s.mp4",
+        "size_mb": 4.86,
+        "video": "1280x720 @ 24/1 (h264)",
+        "duration_s": 10.03,
+        "audio": "aac 48000Hz 2ch",
+        "lufs": -32.8,
+        "true_peak_dbfs": -0.7,
+        "scene_cuts_gt_030": [],
+        "t4_end_psnr_db": null
+      },
+      "site_asset": "/_a/bm-t2-omni12.80d3648026.mp4",
+      "audit": {
+        "hard_cuts": 0,
+        "no_music_prompted": true,
+        "no_music_obeyed": true,
+        "verdict": "Omni 1.2 Flash WIN \u2014 only model of 4 to unscrew cap onto marble and pour from open bottle with pure Foley; rotates bottle in-place (0 cuts)"
+      }
+    },
+    {
+      "case": "T4",
+      "model": "Google Omni 1.2 Flash (Google Flow)",
+      "flow_project_url": "https://flow.google.com/project/6cb55d6c-6b63-451b-bb43-255a8658a9fb",
+      "tested_date": "2026-12-04",
+      "settings": {
+        "resolution": "720p_native",
+        "aspect_ratio": "16:9",
+        "duration_s": 10,
+        "outputs": 1,
+        "quoted_credits": 30
+      },
+      "probe": {
+        "file": "t4_omni12_10s.mp4",
+        "size_mb": 3.65,
+        "video": "1280x720 @ 24/1 (h264)",
+        "duration_s": 10.03,
+        "audio": "aac 48000Hz 2ch",
+        "lufs": -40.7,
+        "true_peak_dbfs": -8.3,
+        "scene_cuts_gt_030": [],
+        "t4_end_psnr_db": 24.48389
+      },
+      "site_asset": "/_a/bm-t4-omni12.1f40032744.mp4",
+      "audit": {
+        "hard_cuts": 0,
+        "no_music_prompted": false,
+        "no_music_obeyed": true,
+        "verdict": "MAGI-2 WIN on 1080p sharpness (27.0 dB vs 24.48 dB); Omni 1.2 Flash fixes Veo 3.1 wall tear cleanly with 0 cuts & quiet cafe ambience"
+      }
+    },
+    {
+      "case": "T5",
+      "model": "Google Omni 1.2 Flash (Google Flow)",
+      "flow_project_url": "https://flow.google.com/project/6cb55d6c-6b63-451b-bb43-255a8658a9fb",
+      "tested_date": "2026-12-04",
+      "settings": {
+        "resolution": "720p_native",
+        "aspect_ratio": "16:9",
+        "duration_s": 10,
+        "outputs": 1,
+        "quoted_credits": 30
+      },
+      "probe": {
+        "file": "t5_omni12_10s.mp4",
+        "size_mb": 5.88,
+        "video": "1280x720 @ 24/1 (h264)",
+        "duration_s": 10.03,
+        "audio": "aac 48000Hz 2ch",
+        "lufs": -30.9,
+        "true_peak_dbfs": -9.1,
+        "scene_cuts_gt_030": [],
+        "t4_end_psnr_db": null
+      },
+      "site_asset": "/_a/bm-t5-omni12.910f223270.mp4",
+      "audit": {
+        "hard_cuts": 0,
+        "no_music_prompted": false,
+        "no_music_obeyed": true,
+        "verdict": "Omni 1.2 Flash WIN over MAGI-2 \u2014 real linen capillary soak, crisp 7/7 CLOSING, 5-finger hands, pure Foley; uses 2.8s cross-dissolve + 6.4s right pan (0 hard cuts)"
+      }
+    },
+    {
+      "case": "T7",
+      "model": "Google Omni 1.2 Flash (Google Flow)",
+      "flow_project_url": "https://flow.google.com/project/6cb55d6c-6b63-451b-bb43-255a8658a9fb",
+      "tested_date": "2026-12-04",
+      "settings": {
+        "resolution": "720p_native",
+        "aspect_ratio": "16:9",
+        "duration_s": 10,
+        "outputs": 1,
+        "quoted_credits": 30
+      },
+      "probe": {
+        "file": "t7_omni12_10s.mp4",
+        "size_mb": 7.83,
+        "video": "1280x720 @ 24/1 (h264)",
+        "duration_s": 10.03,
+        "audio": "aac 48000Hz 2ch",
+        "lufs": -19.2,
+        "true_peak_dbfs": -1.9,
+        "scene_cuts_gt_030": [
+          3.0
+        ],
+        "t4_end_psnr_db": null
+      },
+      "site_asset": "/_a/bm-t7-omni12.d606c68472.mp4",
+      "audit": {
+        "hard_cuts": 1,
+        "no_music_prompted": true,
+        "no_music_obeyed": true,
+        "verdict": "Omni 1.2 Flash WIN \u2014 exact 3.0s Shot 2 rooftop cut, single katana hilt, neon Tokyo skyline held, vivid cyan trails, crisp speech, 0 music"
+      }
+    },
+    {
+      "case": "T8",
+      "model": "Google Omni 1.2 Flash (Google Flow)",
+      "flow_project_url": "https://flow.google.com/project/6cb55d6c-6b63-451b-bb43-255a8658a9fb",
+      "tested_date": "2026-12-04",
+      "settings": {
+        "resolution": "720p_native",
+        "aspect_ratio": "16:9",
+        "duration_s": 10,
+        "outputs": 1,
+        "quoted_credits": 30
+      },
+      "probe": {
+        "file": "t8_omni12_10s.mp4",
+        "size_mb": 6.01,
+        "video": "1280x720 @ 24/1 (h264)",
+        "duration_s": 10.03,
+        "audio": "aac 48000Hz 2ch",
+        "lufs": -23.0,
+        "true_peak_dbfs": -7.3,
+        "scene_cuts_gt_030": [],
+        "t4_end_psnr_db": null
+      },
+      "site_asset": "/_a/bm-t8-omni12.5953522391.mp4",
+      "audit": {
+        "hard_cuts": 0,
+        "no_music_prompted": true,
+        "no_music_obeyed": false,
+        "verdict": "MAGI-2 WIN on 1080p + Shot 2 cut + 0 music; Omni 1.2 Flash keeps clean brass & gear-tapping detail (no cartoon mouth) but 0 cuts & soft harp chime tail ~8.8s"
+      }
+    }
+  ]
+}
